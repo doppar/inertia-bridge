@@ -1,0 +1,11 @@
+parameters:
+    level: 6
+    paths:
+        - src
+    tmpDir: .phpstan.cache
+    treatPhpDocTypesAsCertain: false
+    ignoreErrors:
+        -
+            # Doppar middleware docblocks type $next as \Closure(\Phaseolies\Http\Request).
+            identifier: phpDoc.parseError
+            path: src/Middleware.php
