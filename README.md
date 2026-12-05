@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/doppar/inertia-bridge/actions/workflows/ci.yml"><img src="https://github.com/doppar/inertia-bridge/actions/workflows/ci.yml/badge.svg" alt="Build Status"></a>
+<a href="https://github.com/doppar/inertia-bridge/actions/workflows/tests.yml"><img src="https://github.com/doppar/inertia-bridge/actions/workflows/tests.yml/badge.svg" alt="Build Status"></a>
 <a href="https://packagist.org/packages/doppar/inertia-bridge"><img src="https://img.shields.io/packagist/dt/doppar/inertia-bridge" alt="Total Downloads"></a>
 <a href="https://packagist.org/packages/doppar/inertia-bridge"><img src="https://img.shields.io/packagist/v/doppar/inertia-bridge" alt="Latest Stable Version"></a>
 <a href="https://github.com/doppar/inertia-bridge/blob/main/LICENSE"><img src="https://img.shields.io/github/license/doppar/inertia-bridge" alt="License"></a>
@@ -16,19 +16,6 @@
 The Doppar Inertia Bridge is the server-side adapter for [Inertia.js](https://inertiajs.com). It lets you build single-page React, Vue and Svelte apps while routing, controllers, validation and authorization stay in Doppar: a controller returns a page component and its props instead of an Odo view.
 
 The bridge implements the Inertia 3 protocol, including partial reloads, deferred, optional, merge and once props, validation errors and error bags, flash data, asset versioning, history encryption and server-side rendering. `php pool frontend:install` sets it all up for you.
-
-```php
-use Doppar\InertiaBridge\Facades\Inertia;
-
-#[Route(uri: '/users', name: 'users.index')]
-public function index(): Response
-{
-    return Inertia::render('Users/Index', [
-        'users' => User::all(),
-        'stats' => Inertia::defer(fn() => Stats::summary()),
-    ]);
-}
-```
 
 ## Documentation
 
