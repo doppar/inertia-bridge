@@ -56,6 +56,11 @@
     "extra": {
         "branch-alias": {
             "dev-master": "4.x-dev"
+        },
+        "doppar": {
+            "launchers": [
+                "Doppar\\InertiaBridge\\InertiaLauncher"
+            ]
         }
     },
     "config": {
